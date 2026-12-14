@@ -6,6 +6,13 @@ A lightweight, responsive, mobile-friendly web app for analog photographers to w
 
 **Live app: https://filmcalc.app**
 
+## Screenshots
+
+![Lookup: the cost of a roll](docs/screenshots/lookup.webp)
+
+| ![Pick a film for the shot](docs/screenshots/pick.webp) | ![Your library](docs/screenshots/library.webp) | ![Development times](docs/screenshots/process.webp) |
+|---|---|---|
+
 ## Learn more
 
 - **[Finding the cheapest lab for a roll](https://github.com/trentnbauer/FilmCalc/wiki/Finding-the-Cheapest-Lab)**
