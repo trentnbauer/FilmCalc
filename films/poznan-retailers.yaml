@@ -16,7 +16,7 @@ films:
     bundles:
       - rolls: 1
         exposures: 24
-        filmCost: 48.0
+        filmCost: 39.0
         storeName: Film-Graf
         buyLink: https://filmgraf.pl/kodak-tri-x-400-135-24-negatyw-film-czarno-bialy-iso400-24-klatki-p-32236.html
         availability: city
@@ -56,7 +56,7 @@ films:
     bundles:
       - rolls: 1
         exposures: 36
-        filmCost: 109.0
+        filmCost: 84.0
         storeName: Film-Graf
         buyLink: https://filmgraf.pl/kodak-professional-t-max-3200-135-36-negatyw-film-czarno-bialy-iso3200-36-klatek-p-24258.html
         availability: city
@@ -74,7 +74,7 @@ films:
     bundles:
       - rolls: 1
         exposures: 36
-        filmCost: 119.0
+        filmCost: 89.0
         storeName: Film-Graf
         buyLink: https://filmgraf.pl/kodak-professional-ektar-100-135-36-negatyw-film-kolorowy-iso100-36-klatek-p-22823.html
         availability: city
