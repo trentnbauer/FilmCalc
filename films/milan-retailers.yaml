@@ -126,7 +126,7 @@ films:
     bundles:
       - rolls: 3
         exposures: 36
-        filmCost: 42
+        filmCost: 44
         storeName: FCF
         buyLink: https://www.fcf.it/kodak-ultramax-400-135-36-400-iso-3-rullini.html
         availability: city
@@ -556,7 +556,7 @@ films:
     bundles:
       - rolls: 1
         exposures: 12
-        filmCost: 10
+        filmCost: 11
         storeName: FCF
         buyLink: https://www.fcf.it/rollei-rpx-400-120-400-iso-rullino-singolo.html
         availability: city
@@ -572,7 +572,7 @@ films:
     bundles:
       - rolls: 1
         exposures: 12
-        filmCost: 10.5
+        filmCost: 11.5
         storeName: FCF
         buyLink: https://www.fcf.it/rollei-superpan-200-120-200-iso-rullino-singolo.html
         availability: city
