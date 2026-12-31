@@ -290,7 +290,7 @@ films:
     bundles:
       - rolls: 1
         exposures: 12
-        filmCost: 30
+        filmCost: 32
         storeName: Foto-Kram
         buyLink: https://foto-kram.pl/produkt/akcesoria/filmy-i-klisze/film-ilford-kentmere-400-120/
         availability: city
@@ -626,7 +626,7 @@ films:
     bundles:
       - rolls: 1
         exposures: 36
-        filmCost: 36
+        filmCost: 38
         storeName: Foto-Kram
         buyLink: https://foto-kram.pl/produkt/akcesoria/filmy-i-klisze/film-rollei-rpx-100-36/
         availability: city
@@ -658,7 +658,7 @@ films:
     bundles:
       - rolls: 1
         exposures: 36
-        filmCost: 36
+        filmCost: 38
         storeName: Foto-Kram
         buyLink: https://foto-kram.pl/produkt/akcesoria/filmy-i-klisze/film-rollei-rpx-40036/
         availability: city
